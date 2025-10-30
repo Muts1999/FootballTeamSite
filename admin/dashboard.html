@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard | TeamName FC</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/admin.js"></script>
+</head>
+<body onload="checkLogin()">
+  <header class="admin-header">
+    <img src="../assets/logo.png" alt="Team Logo" class="admin-logo">
+    <h1>TeamName FC Admin Dashboard</h1>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </header>
+
+  <main class="dashboard">
+    <section class="stats">
+      <div class="card">
+        <h3>Players</h3>
+        <p id="playerCount">23</p>
+      </div>
+      <div class="card">
+        <h3>Fixtures</h3>
+        <p id="fixtureCount">6</p>
+      </div>
+      <div class="card">
+        <h3>Announcements</h3>
+        <p id="newsCount">4</p>
+      </div>
+    </section>
+
+    <section class="admin-actions">
+      <h2>Manage</h2>
+      <div class="btn-group">
+        <a href="players.html" class="admin-btn">Players</a>
+        <a href="fixtures.html" class="admin-btn">Fixtures</a>
+        <a href="announcements.html" class="admin-btn">Announcements</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="admin-footer">
+    <p>© 2025 TeamName FC | Admin Panel</p>
+  </footer>
+</body>
+</html>

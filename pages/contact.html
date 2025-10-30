@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | TeamName FC</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <img src="../assets/logo.png" alt="Team Logo" class="logo">
+    <h1>TeamName FC</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="players.html">Players</a>
+      <a href="fixtures.html">Fixtures</a>
+      <a href="news.html">News</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Contact Us</h2>
+      <p>Have a question or want to reach the management? Fill out the form below.</p>
+    </section>
+
+    <section class="contact-section">
+      <form class="contact-form" onsubmit="return sendMessage(event)">
+        <input type="text" id="name" placeholder="Your Name" required>
+        <input type="email" id="email" placeholder="Your Email" required>
+        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+
+      <div class="contact-info">
+        <p><strong>Email:</strong> info@teamnamefc.com</p>
+        <p><strong>Phone:</strong> +254 700 000 000</p>
+        <p><strong>Location:</strong> Nairobi, Kenya</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 TeamName FC — All rights reserved</p>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

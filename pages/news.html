@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>News | TeamName FC</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <header>
+    <img src="../assets/logo.png" alt="Team Logo" class="logo">
+    <h1>TeamName FC</h1>
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="players.html">Players</a>
+      <a href="fixtures.html">Fixtures</a>
+      <a href="news.html">News</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h2>Team News & Announcements</h2>
+      <p>Latest updates and club statements.</p>
+    </section>
+
+    <section class="news-section">
+      <article class="news-card">
+        <img src="../assets/news1.jpg" alt="News 1">
+        <div>
+          <h3>TeamName FC Signs New Forward</h3>
+          <p>We’re delighted to announce the signing of rising star Brian Mwangi to strengthen our attacking line this season.</p>
+          <small>Posted on October 28, 2025</small>
+        </div>
+      </article>
+
+      <article class="news-card">
+        <img src="../assets/news2.jpg" alt="News 2">
+        <div>
+          <h3>Training Camp Kicks Off Next Week</h3>
+          <p>All players are expected at the training grounds on Monday for preseason preparations. Let’s get ready!</p>
+          <small>Posted on October 25, 2025</small>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 TeamName FC — All rights reserved</p>
+  </footer>
+  <script>
+  document.addEventListener("DOMContentLoaded", () => {
+    const container = document.querySelector(".news-section");
+
+    // Load announcements from localStorage
+    const announcements = JSON.parse(localStorage.getItem("announcements")) || [];
+
+    if (announcements.length === 0) {
+      container.innerHTML = "<p>No recent news yet. Check back soon!</p>";
+      return;
+    }
+
+    // Generate announcement cards dynamically
+    container.innerHTML = announcements.map(a => `
+      <article class="news-card">
+        <img src="../assets/news1.jpg" alt="Announcement">
+        <div>
+          <h3>${a.title}</h3>
+          <p>${a.message}</p>
+          <small>Posted on ${a.date}</small>
+        </div>
+      </article>
+    `).join("");
+  });
+</script>
+
+</body>
+</html>

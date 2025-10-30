@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Players</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/admin.js" defer></script>
+</head>
+<body onload="checkLogin(); loadPlayers();">
+
+  <header class="admin-header">
+    <img src="../assets/logo.png" alt="Team Logo" class="admin-logo">
+    <h1>Manage Players</h1>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </header>
+
+  <main class="admin-main">
+    <section class="player-form">
+      <h2>Add New Player</h2>
+      <form id="playerForm" onsubmit="return addPlayer(event)">
+        <input type="text" id="playerName" placeholder="Player Name" required>
+        <input type="text" id="playerPosition" placeholder="Position" required>
+        <input type="number" id="playerNumber" placeholder="Jersey Number" required>
+        <input type="url" id="playerPhoto" placeholder="Photo URL" required>
+        <button type="submit">Add Player</button>
+      </form>
+    </section>
+
+    <section class="player-list">
+      <h2>Team Players</h2>
+      <div id="playersContainer"></div>
+    </section>
+
+    <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+  </main>
+
+  <footer class="admin-footer">
+    <p>© 2025 TeamName FC | Admin Panel</p>
+  </footer>
+
+</body>
+</html>

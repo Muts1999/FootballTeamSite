@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin | Announcements</title>
+  <link rel="stylesheet" href="css/admin.css">
+  <script src="js/admin.js"></script>
+</head>
+<body onload="checkLogin(); loadAnnouncements();">
+  <header class="admin-header">
+    <img src="../assets/logo.png" alt="Team Logo" class="admin-logo">
+    <h1>Manage Announcements</h1>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </header>
+
+  <main class="admin-main">
+    <section class="announcement-form">
+      <h2>Create New Announcement</h2>
+      <form id="announcementForm" onsubmit="return addAnnouncement(event)">
+        <input type="text" id="announcementTitle" placeholder="Announcement Title" required>
+        <textarea id="announcementMessage" placeholder="Write your message..." required></textarea>
+        <button type="submit">Post Announcement</button>
+      </form>
+    </section>
+
+    <section class="announcement-list">
+      <h2>Recent Announcements</h2>
+      <div id="announcementsContainer"></div>
+    </section>
+
+    <a href="dashboard.html" class="back-link">← Back to Dashboard</a>
+  </main>
+
+  <footer class="admin-footer">
+    <p>© 2025 TeamName FC | Admin Panel</p>
+  </footer>
+</body>
+</html>
